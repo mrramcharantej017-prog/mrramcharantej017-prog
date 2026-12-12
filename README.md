@@ -38,5 +38,5 @@ A B.Tech CSE student learning Machine Learning fundamentals and building practic
 ## 📫 Contact
 
 - GitHub: https://github.com/mrramcharantej017-prog
-- LinkedIn: YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/ram-charan-tej-d-951410360?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: dumpetiramcharantej@gmail.com
